@@ -6,6 +6,15 @@ I believe in a simple engineering philosophy: **Build → Experiment → Learn �
 - 📍 Mumbai, India
 - 💼 [LinkedIn](https://www.linkedin.com/in/shravan-lingayat-9414532bb/)
 - 📫 [shravanlingayat@gmail.com](mailto:shravanlingayat@gmail.com)
+- 🚀 **Open to:** Applied AI, LLM Engineering, and Data Engineering roles & collaborations
+
+---
+
+## Core Skills
+
+- **AI & LLMs:** Google ADK, FastMCP, RAG, ChromaDB, Qwen 2.5, Scikit-learn
+- **Backend & Data:** Python, FastAPI, SQL Server, T-SQL, ETL, Star Schema, Pandas
+- **Frontend & Infra:** React 19, TypeScript, Docker
 
 ---
 
