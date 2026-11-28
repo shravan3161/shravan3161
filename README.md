@@ -1,6 +1,6 @@
 # Hi, I'm Shravan Lingayat 👋
 
-Engineering undergrad in Mumbai obsessed with **applied AI** and **data systems**. I like building things that turn raw data and LLMs into fast, reliable tools—from **MCP-powered RAG servers** and **unsupervised fraud detection** to **automated SQL data warehouses**.
+Engineering undergrad from DJSCE Mumbai, Obsessed with **applied AI** and **data systems**. I like building things that turn raw data and LLMs into fast, reliable tools—from **MCP-powered RAG servers** and **unsupervised fraud detection** to **automated SQL data warehouses**.
 
 - 📍 Mumbai, India
 - 💼 [LinkedIn](https://www.linkedin.com/in/shravan-lingayat-9414532bb/)
