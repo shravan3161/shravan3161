@@ -19,7 +19,7 @@ I build practical **RAG / MCP agent systems**, **end-to-end data pipelines**, an
 | **[DBSCAN Financial Anomaly Detection](https://github.com/shravan3161/dbscan-financial-anomaly-detection)** | Unsupervised fraud pipeline on 10,000 transactions (0.16% fraud) using 23-component PCA (95% variance); 81.25% recall & 12.2% fewer false positives | Python, Scikit-learn, PCA, RobustScaler, Pandas |
 | **[SQL Data Warehouse](https://github.com/shravan3161/SQL-Data-Warehouse-Project)** | Automated Bronze → Silver → Gold Medallion ETL pipeline batch-loading 116K+ CRM/ERP records into a Star Schema view layer | SQL Server, T-SQL, ETL, Star Schema |
 | **[Data Jobs Salary Dashboard](https://github.com/shravan3161/excel-data-jobs-salary-dashboard)** | Interactive Excel 365 dynamic-array dashboard benchmarking 32,672 global data-role postings across 10 roles and 111 countries | Excel 365, Dynamic Arrays, XLOOKUP, Data Validation |
-| **[Disk-Leaf](https://github.com/nigam-30/Disk-Leaf)** | Local-first, offline LaTeX writer & compiler with vector PDF preview, SyncTeX, and Overleaf ZIP support | Tauri v2, Rust, React, TypeScript, CodeMirror 6, KaTeX |
+| **[Disk-Leaf](https://github.com/nigam-30/Disk-Leaf)** (with @nigam-30) | Local-first, offline LaTeX writer & compiler with vector PDF preview, SyncTeX, and Overleaf ZIP support | Tauri v2, Rust, React, TypeScript, CodeMirror 6, KaTeX |
 
 ---
 
