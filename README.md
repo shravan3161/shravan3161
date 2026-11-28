@@ -2,7 +2,7 @@
 
 **AI Engineering & Data Analytics** undergraduate pursuing a **B.Tech in Electronics & Telecommunication (Honors in AI & ML)** at Dwarkadas J. Sanghvi College of Engineering, Mumbai (`2023 – 2027`).
 
-I build practical **RAG / MCP agent systems**, **end-to-end data pipelines**, and **unsupervised ML workflows**—with a focus on measurable latency, accuracy, and clean data modeling.
+I  have built practical **RAG / MCP agent systems**, **end-to-end data pipelines**, and **unsupervised ML workflows**—with a focus on measurable latency, accuracy, and clean data modeling.
 
 - 📍 Mumbai, India
 - 💼 [LinkedIn](https://www.linkedin.com/in/shravan-lingayat-9414532bb/)
@@ -22,12 +22,3 @@ I build practical **RAG / MCP agent systems**, **end-to-end data pipelines**, an
 | **[CodeCourt](https://github.com/shravan3161/code-court)** ([Live Demo](https://refactor-radar-ruby.vercel.app)) | Adversarial code-review tool where proposer and skeptic agents pressure-test candidate patches | TypeScript, Next.js |
 
 ---
-
-## Tech Stack & Certifications
-
-- **AI & Backend:** Python, FastAPI, FastMCP, LangChain, ChromaDB, Google ADK, Docker
-- **Data & ML:** SQL (T-SQL / SQL Server), Pandas, NumPy, Scikit-learn, Statsmodels, Power BI, Excel (Power Query, Power Pivot, DAX)
-- **Certifications:**
-  - *5-Day AI Agents Intensive Course* — Kaggle (July 2026)
-  - *Fundamentals of Generative AI* — AWS Academy (February 2026)
-  - *AWS Data Engineering* — AWS Academy (September 2025)
