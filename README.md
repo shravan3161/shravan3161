@@ -20,12 +20,3 @@ Engineering undergrad from DJSCE Mumbai, Obsessed with **applied AI** and **data
 | **[Disk-Leaf](https://github.com/nigam-30/Disk-Leaf)** (with [@nigam-30](https://github.com/nigam-30)) | Local-first, offline LaTeX writer & compiler with vector PDF preview, SyncTeX, and Overleaf ZIP support | Tauri v2, Rust, React, TypeScript, CodeMirror 6, KaTeX |
 
 ---
-
-## Tech Stack & Certifications
-
-- **AI & Backend:** Python, FastAPI, FastMCP, LangChain, ChromaDB, Google ADK, Docker
-- **Data & ML:** SQL (T-SQL / SQL Server), Pandas, NumPy, Scikit-learn, Statsmodels, Power BI, Excel (Power Query, Power Pivot, DAX)
-- **Certifications:**
-  - *5-Day AI Agents Intensive Course* — Kaggle (July 2026)
-  - *Fundamentals of Generative AI* — AWS Academy (February 2026)
-  - *AWS Data Engineering* — AWS Academy (September 2025)
