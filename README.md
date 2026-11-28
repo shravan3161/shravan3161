@@ -23,11 +23,3 @@ I build practical **RAG / MCP agent systems**, **end-to-end data pipelines**, an
 
 ---
 
-## Tech Stack & Certifications
-
-- **AI & Backend:** Python, FastAPI, FastMCP, LangChain, ChromaDB, Google ADK, Docker
-- **Data & ML:** SQL (T-SQL / SQL Server), Pandas, NumPy, Scikit-learn, Statsmodels, Power BI, Excel (Power Query, Power Pivot, DAX)
-- **Certifications:**
-  - *5-Day AI Agents Intensive Course* — Kaggle (July 2026)
-  - *Fundamentals of Generative AI* — AWS Academy (February 2026)
-  - *AWS Data Engineering* — AWS Academy (September 2025)
