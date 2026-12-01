@@ -1,13 +1,13 @@
 # Hi, I'm Shravan Lingayat 👋
 
-I'm interested in building practical solutions at the intersection of **Applied AI, LLM Applications, and Data Engineering/Analyst/Science** Roles. I enjoy turning ideas into working systems, experimenting with new technologies, and continuously iterating on my work to make it better.
+I'm interested in building practical solutions at the intersection of **Applied AI, LLM Applications, and Data Related** Roles. I enjoy turning ideas into working systems, experimenting with new technologies, and continuously iterating on my work to make it better.
 I believe in a simple engineering philosophy: **Build → Experiment → Learn → Iterate → Improve.**
  I genuinely love building and contributing to projects-it's what keeps me energized and busy. Outside of code, I'm a huge music nerd who loves diving into the technical side of how music works.
 
 - 📍 Mumbai, India
 - 💼 [LinkedIn](https://www.linkedin.com/in/shravan-lingayat-9414532bb/)
 - 📫 [shravanlingayat@gmail.com](mailto:shravanlingayat@gmail.com)
-- 🚀 **Open to:** Applied AI, LLM Engineering, and Data Engineering roles & collaborations
+- 🚀 **Open to:** Applied AI, LLM Engineering, and Data Engineering/Analyst/Science roles & collaborations
 
 
 ---
