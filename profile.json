@@ -1,0 +1,26 @@
+{
+  "username": "shravan3161",
+  "name": "Shravan Lingayat",
+  "accent": "#d7ff3c",
+  "roles": ["Applied AI", "LLM Engineering", "Data Engineering"],
+  "chips": ["@shravan3161", "Mumbai, India"],
+  "headlines": [
+    "Build -> Experiment -> Learn -> Iterate -> Improve.",
+    "Applied AI, LLM Engineering, and Data pipelines.",
+    "Building RAG, MCP agents, and data systems."
+  ],
+  "about": "I build practical solutions at the intersection of Applied AI, LLM Engineering, and Data—from MCP-powered RAG assistants and carbon intelligence platforms to Medallion SQL data warehouses and fraud detection pipelines. Outside of code, I'm a huge music nerd who loves diving into how music works.",
+  "now": "building RAG-Ingestion-Pipeline and exploring Applied AI & Data roles.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/shravan-lingayat", "url": "https://www.linkedin.com/in/shravan-lingayat-9414532bb/"},
+    {"kind": "github", "label": "GitHub", "handle": "@shravan3161", "url": "https://github.com/shravan3161"}
+  ],
+  "work_subtitle": "featured projects",
+  "projects": [
+    {"repo": "ecotracker", "description": "Enterprise AI carbon intelligence platform with Google ADK, FastMCP, and React.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "rag-mcp-knowledge-assistant", "description": "Local RAG knowledge assistant using MCP, ChromaDB, FastAPI, and Docker.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "SQL-Data-Warehouse-Project", "description": "Automated Medallion ETL data warehouse in SQL Server with Star Schema analytics.", "language": "TSQL", "language_color": "#e38c00"},
+    {"repo": "dbscan-financial-anomaly-detection", "description": "Unsupervised credit card fraud detection pipeline using DBSCAN and PCA.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["py", "fastapi", "react", "sklearn", "pytorch", "anaconda", "mysql", "sqlite", "docker", "git", "github", "vscode"]
+}

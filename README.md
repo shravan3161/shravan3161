@@ -1,28 +1,35 @@
-# Hi, I'm Shravan Lingayat 👋
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Shravan Lingayat. Applied AI / LLM Engineering / Data Engineering.">
+</p>
 
-I'm interested in building practical solutions at the intersection of **Applied AI, LLM Engineering, and Data** roles. I enjoy turning ideas into working systems, experimenting with new technologies, and continuously iterating on my work to make it better.
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Build -&gt; Experiment -&gt; Learn -&gt; Iterate -&gt; Improve. Applied AI, LLM Engineering, and Data pipelines. Building RAG, MCP agents, and data systems. I build practical solutions at the intersection of Applied AI, LLM Engineering, and Data—from MCP-powered RAG assistants and carbon intelligence platforms to Medallion SQL data warehouses and fraud detection pipelines. Outside of code, I&#x27;m a huge music nerd who loves diving into how music works. Right now: building RAG-Ingestion-Pipeline and exploring Applied AI &amp; Data roles.">
+</p>
 
-I believe in a simple engineering philosophy: **Build → Experiment → Learn → Iterate → Improve.**
+<p align="center">
+  <a href="https://www.linkedin.com/in/shravan-lingayat-9414532bb/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/shravan-lingayat"></a>
+  <a href="https://github.com/shravan3161"><img src="assets/link-2.svg" width="48%" alt="GitHub @shravan3161"></a>
+</p>
 
-I genuinely love building and contributing to projects—it's what keeps me energized and busy. Outside of code, I'm a huge music nerd who loves diving into the technical side of how music works.
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-- 📍 Mumbai, India
-- 💼 [LinkedIn](https://www.linkedin.com/in/shravan-lingayat-9414532bb/)
-- 📫 [shravanlingayat@gmail.com](mailto:shravanlingayat@gmail.com)
-- 🚀 **Open to:** Applied AI, LLM Engineering, and Data Engineering/Analyst/Science roles & collaborations
+<p align="center">
+  <a href="https://github.com/shravan3161/ecotracker"><img src="assets/project-1.svg" width="49%" alt="ecotracker: Enterprise AI carbon intelligence platform with Google ADK, FastMCP, and React."></a>
+  <a href="https://github.com/shravan3161/rag-mcp-knowledge-assistant"><img src="assets/project-2.svg" width="49%" alt="rag-mcp-knowledge-assistant: Local RAG knowledge assistant using MCP, ChromaDB, FastAPI, and Docker."></a>
+  <a href="https://github.com/shravan3161/SQL-Data-Warehouse-Project"><img src="assets/project-3.svg" width="49%" alt="SQL-Data-Warehouse-Project: Automated Medallion ETL data warehouse in SQL Server with Star Schema analytics."></a>
+  <a href="https://github.com/shravan3161/dbscan-financial-anomaly-detection"><img src="assets/project-4.svg" width="49%" alt="dbscan-financial-anomaly-detection: Unsupervised credit card fraud detection pipeline using DBSCAN and PCA."></a>
+</p>
 
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, fastapi, react, sklearn, pytorch, anaconda, mysql, sqlite, docker, git, github, vscode">
+</p>
 
----
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="shravan3161's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-## Featured Projects
-
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| **[EcoTracker](https://github.com/shravan3161/ecotracker)** ([Live Demo](https://ecotracker-hjj5.onrender.com)) | Enterprise AI sustainability & carbon intelligence platform with multi-tenant budgets, eco-swap recommendations, and 29 passing `pytest` tests | Google ADK, FastMCP, FastAPI, React 19, Docker |
-| **[RAG-MCP Knowledge Assistant](https://github.com/shravan3161/rag-mcp-knowledge-assistant)** | Local RAG assistant partitioning technical docs across 3 MCP domain tools; ~34 ms vector search and 84% lower latency via in-memory execution | Python, FastAPI, FastMCP, ChromaDB, Qwen 2.5, Docker |
-| **[DBSCAN Financial Anomaly Detection](https://github.com/shravan3161/dbscan-financial-anomaly-detection)** | Unsupervised fraud pipeline on 10,000 transactions (0.16% fraud) using 23-component PCA (95% variance); 81.25% recall & 12.2% fewer false positives | Python, Scikit-learn, PCA, RobustScaler, Pandas |
-| **[SQL Data Warehouse](https://github.com/shravan3161/SQL-Data-Warehouse-Project)** | Automated Bronze → Silver → Gold Medallion ETL pipeline batch-loading 116K+ CRM/ERP records into a Star Schema view layer | SQL Server, T-SQL, ETL, Star Schema |
-| **[Data Jobs Salary Dashboard](https://github.com/shravan3161/excel-data-jobs-salary-dashboard)** | Interactive Excel 365 dynamic-array dashboard benchmarking 32,672 global data-role postings across 10 roles and 111 countries | Excel 365, Dynamic Arrays, XLOOKUP, Data Validation |
-| **[Disk-Leaf](https://github.com/nigam-30/Disk-Leaf)**  | Local-first, offline LaTeX writer & compiler with vector PDF preview, SyncTeX, and Overleaf ZIP support (Collaboration with [@nigam-30](https://github.com/nigam-30)) | Tauri v2, Rust, React, TypeScript, CodeMirror 6, KaTeX |
-
----
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of shravan3161's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
